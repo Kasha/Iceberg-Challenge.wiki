@@ -10,7 +10,7 @@ You can assume all coordinates are positive decimals (if you wish) and all polyg
 1. Route Plan for creating start, end points and polygons
 2. Short Path Calculation
 3. Visual display of Shapes and shortest path
-4. 2 Route Plan Objects, 
+4. Two Route Plan Objects, 
  1. Demo with predefined start, end points and polygons.
  2. Route Plan for creating points and polygons
 Technology
@@ -23,9 +23,9 @@ Structure
 
 **Tech**
 
-Javascript (ES6), Angularjs, Bootstrap, JQuery
+Javascript (ES6), Angularjs, Bootstrap, JQuery, Canvas
 
-5.**Route Plan Class**
+5.**Structure**
  1. Create, Add and Manage a collection of Circles and Shapes
  2. Draw Shapes
  3. Calculates Shortest Path 
