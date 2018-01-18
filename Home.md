@@ -1,9 +1,12 @@
 ![Iceberg 3 shapes route check](http://veeca.me/iceberg/img/iceberg2.png)The Icebergs Challenge
+
 **The task**					
+
 Navigate a ship from point A to point B in the Northern Ocean with icebergs. The path should be as short as possible and not cross any of the icebergs (touching an iceberg’s edge or corner is OK).
 You can assume all coordinates are positive decimals (if you wish) and all polygons are convex.
 
-**Iceberg Web App **
+**Iceberg Web App**
+
 1. Route Plan for creating start, end points and polygons
 2. Short Path Calculation
 3. Visual display of Shapes and shortest path
