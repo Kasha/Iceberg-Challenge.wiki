@@ -1,9 +1,9 @@
 ![Iceberg 3 shapes route check](http://veeca.me/iceberg/img/iceberg2.png)The Icebergs Challenge
-The task					
+**The task**					
 Navigate a ship from point A to point B in the Northern Ocean with icebergs. The path should be as short as possible and not cross any of the icebergs (touching an iceberg’s edge or corner is OK).
 You can assume all coordinates are positive decimals (if you wish) and all polygons are convex.
 
-Iceberg Web App 
+**Iceberg Web App **
 1. Route Plan for creating start, end points and polygons
 2. Short Path Calculation
 3. Visual display of Shapes and shortest path
@@ -13,11 +13,12 @@ Iceberg Web App
 Technology
 ES6 updated code and OO syntax, Angular, Bootstrap, HTML5 Canvas (Java script only)
 
-Install
+**Install**
+
 Copy folder as is to your host server (Copy and Play)
 Structure
 
-5.Route Plan Class
+5.**Route Plan Class**
  1. Create, Add and Manage a collection of Circles and Shapes
  2. Draw Shapes
  3. Calculates Shortest Path 
@@ -33,7 +34,7 @@ Structure
 9. GraphSearchAlgo Module with shapeCtrl for Setting and Adding Shapes to Route Plan, execute short path method and display data
 
 
-Graph Edges Algorithm
+**Graph Edges Algorithm**
 Navigate a ship from point A to point B in the Northern Ocean with icebergs. The path should be as short as possible and not cross any of the icebergs (touching the iceberg is OK).
 Assumptions:
 All polygons are convex.
