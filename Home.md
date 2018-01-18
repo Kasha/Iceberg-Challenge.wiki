@@ -21,6 +21,10 @@ ES6 updated code and OO syntax, Angular, Bootstrap, HTML5 Canvas (Java script on
 Copy folder as is to your host server (Copy and Play)
 Structure
 
+**Tech**
+
+Javascript (ES6), Angularjs, Bootstrap, JQuery
+
 5.**Route Plan Class**
  1. Create, Add and Manage a collection of Circles and Shapes
  2. Draw Shapes
